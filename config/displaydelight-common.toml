@@ -13,7 +13,7 @@
 	#Should wandering traders sell food block items that are unobtainable in survival due to missing compat?
 	WanderingTraderSellFoodBlock = false
 	#Should creative tab items disabled? Try turning this on if this mod's items take too much space in JEI
-	DisableCreativeTabItems = false
+	DisableCreativeTabItems = true
 	#Should shift right-click interation to place all items be disabled?
 	DisablePlaceAllInteratction = false
 	#Should shift right-click interation to take all items be disabled?

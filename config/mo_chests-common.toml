@@ -1,0 +1,16 @@
+[V]
+	# Default: 45
+	# Range: 0 ~ 324
+	ironChestSlots = 54
+	# Default: 72
+	# Range: 0 ~ 324
+	goldChestSlots = 72
+	# Default: 99
+	# Range: 0 ~ 324
+	diamondChestSlots = 99
+	# Default: 162
+	# Range: 0 ~ 324
+	netheriteChestSlots = 180
+	# Default: 9
+	# Range: 0 ~ 324
+	glassChestSlots = 72

@@ -1,0 +1,148 @@
+configVersion = 4
+
+[trading]
+	ancientBoneEmeraldCost = 3
+	ancientBoneTradeReceive = 1
+	clericLevelForTrade = 3
+
+[wolfStats]
+	wildWolfMaxHealth = 15.0
+	wildWolfAttackDamage = 4.0
+	wildWolfMovementSpeed = 0.4
+	tamedMinAttack = 2.0
+	tamedMaxAttack = 6.0
+	tamedMinHealth = 20.0
+	tamedMaxHealth = 35.0
+	tamedMinSpeed = 0.3
+	tamedMaxSpeed = 0.4
+	tamedGathererMinGiftChance = 0.0
+	tamedGathererMaxGiftChance = 0.0025
+	tamedHunterMinGiftChance = 0.0
+	tamedHunterMaxGiftChance = 0.4
+	tamedMinWanderRange = 5.0
+	tamedMaxWanderRange = 12.0
+	hunterMinAttack = 3.0
+	hunterMaxAttack = 6.0
+	hunterMinHealth = 25.0
+	hunterMaxHealth = 35.0
+	hunterMinSpeed = 0.3
+	hunterMaxSpeed = 0.36
+	hunterGiftChanceMin = 0.0
+	hunterGiftChanceMax = 0.2
+	hunterMinWanderRange = 5.0
+	hunterMaxWanderRange = 9.0
+	gathererMinAttack = 2.0
+	gathererMaxAttack = 4.0
+	gathererMinHealth = 20.0
+	gathererMaxHealth = 28.0
+	gathererMinSpeed = 0.33
+	gathererMaxSpeed = 0.4
+	gathererGiftChanceMin = 0.00125
+	gathererGiftChanceMax = 0.0025
+	gathererMinWanderRange = 8.0
+	gathererMaxWanderRange = 12.0
+
+[behavior]
+	allowNonOwnerCare = true
+	preventOwnerFriendlyFireToWolf = true
+	preventAnyFriendlyFireToWolf = false
+	preventNonOwnersFromBreeding = true
+	babyWolvesAlwaysWild = true
+	enableTeleportSound = true
+	enableGenderSystem = true
+	allowFallDamage = true
+	enableTotemReroll = false
+	tamedFollowStopDistance = 1.0
+	additionalBlocksFromWanderToTeleport = 3.0
+	emoteChance = 1.667E-4
+	emoteMaxDistance = 30.0
+	pairedActionRange = 7.0
+	enableSoloEmotes = true
+	enablePairedEmotes = true
+	gathererGiftOwnerRange = 20.0
+	enableGathererGift = true
+	enableHunterGift = true
+
+[misc]
+	heartIconHealthAmount = 4.0
+	ancientBoneSkeletonDropChance = 0.1
+	shouldAlwaysRenderName = true
+	tameChance = 2
+	allowVanillaTaming = false
+	statusEffectDurationSeconds = 10
+	secondsToInteract = 5
+	interactionsToCompletion = 3
+	trainingStickDurability = 99
+	enableReviveMechanics = true
+	maleChanceForHunter = 0.7
+	femaleChanceForGatherer = 0.7
+
+[notifications]
+	wolfKilledMobNotif = true
+	wolfRevivedNotif = true
+	newWolfGetNotif = true
+	wolfGiftNotif = true
+	wolfInteractionProgressNotif = true
+	wolfInteractionCompletedNotif = true
+	wolfNonOwnerInteractionCompletedNotif = true
+	tamingHintNotif = true
+	wolfHealthFeedNotif = true
+	wolfUnloadNotif = true
+
+[debug]
+	enableDebugLogging = true
+	enableNbtWarnings = true
+
+[care]
+	enabled = true
+	depletionTicks = 480
+	regenerationThreshold = 80
+	regenerationTicks = 200
+	starvationTicks = 1200
+	foodRestore = 25
+	seekThreshold = 50
+	refillTarget = 81
+	droppedFood = true
+	droppedFoodRange = 16.0
+
+[genetics]
+	mutationChance = 0.1
+	mutationStrength = 0.05
+
+[home]
+	enabled = true
+	maxRadius = 32
+	bedRevival = false
+
+[fetch]
+	enabled = true
+	acquireRange = 16.0
+	continueRange = 32.0
+	totalTicks = 2400
+	noProgressTicks = 200
+
+[variants]
+	naturalSpawning = true
+	netherHealthMultiplier = 1.25
+	netherAttackMultiplier = 1.25
+	netherSpeedMultiplier = 1.05
+	endHealthMultiplier = 1.5
+	endAttackMultiplier = 1.5
+	endSpeedMultiplier = 1.1
+	witherHealthMultiplier = 2.0
+	witherAttackMultiplier = 2.0
+	witherSpeedMultiplier = 1.2
+	netherSpawnWeight = 10
+	endSpawnWeight = 2
+	witherSpawnWeight = 1
+	ancientWitherBoneDropChance = 0.0325
+	netherIgnitionTicks = 80
+	witherEffectTicks = 100
+	endTeleportCooldownTicks = 100
+	endTeleportMinDistance = 3.0
+	endTeleportMaxDistance = 6.0
+	packDefense = true
+	packRadius = 16.0
+	packMaxRecruits = 8
+	packAngerMinTicks = 400
+	packAngerMaxTicks = 799

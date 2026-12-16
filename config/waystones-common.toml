@@ -72,7 +72,7 @@
 
 [client]
 	#If enabled, the text overlay on waystones will no longer always render at full brightness.
-	disableTextGlow = false
+	disableTextGlow = true
 
 [compatibility]
 	#If enabled, JourneyMap waypoints will be created for each activated waystone.
@@ -81,8 +81,6 @@
 	preferJourneyMapIntegrationMod = false
 	#If enabled, Waystones will add markers for waystones and sharestones to Dynmap.
 	dynmap = false
-	#Set to true to apply Waystones' entity teleport packet fix to all entity teleports, including vanilla and other mods.
-	fixVanillaTeleportBug = false
 
 [blueMap]
 	#Controls whether Waystones' BlueMap integration should be loaded

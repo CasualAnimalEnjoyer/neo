@@ -1,0 +1,6 @@
+#Whether the gem codex has a button in the inventory, beside the recipe book.
+#Off, the codex still opens with its key (Alt+G by default, in Controls).
+codex_button = false
+#Whether the runewords draw their own effects: crystal facets, Storm's lightning.
+#Off, every word shows only small sparks - lighter, and quieter under a shader pack.
+runeword_effects = true

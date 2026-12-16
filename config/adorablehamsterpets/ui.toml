@@ -3,9 +3,9 @@ version = 0
 # Hand-delivers the sacred texts on first login.
 enableAutoGuidebookDelivery = false
 # If Auto Delivery is disabled (like in most modpacks), give the guidebook the first time the player actually spots a wild hamster from 10 blocks away. This will only trigger once, and only if the player has never received the guidebook before.
-enableAutoGuidebookDeliveryFallback = true
+enableAutoGuidebookDeliveryFallback = false
 # A list of players who have already seen the missing guidebook warning. This helps ensure that each player sees the warning only once. It was broken for a while, but it is fixed as of v3.7.0.
-playersWhoHaveSeenGuidebookWarning = [  ]
+playersWhoHaveSeenGuidebookWarning = ["GgreenTeaa","Cova"]
 # How long (in ticks) I wait before realizing you're book-less and panicking. 3600 = 3 minutes.
 guidebookWarningTimer = 3600
 # If true, you must hold sneak to expose their genetic secrets. If false, their DNA is proudly broadcasted to you at all times. Set to False by default so I don't get spammed on Discord.
@@ -33,9 +33,9 @@ showJadeEyeColor = true
 # Display whether the hamster is currently in Pacifist, Menace, or just Standard aggression mode.
 showJadeAggressionState = true
 # Show Severe, Recovering, or Nearly Cured while looking at a fevered hamster.
-showJadeRedstoneFeverRecovery = false
+showJadeRedstoneFeverRecovery = true
 # Show whether a hamster is Untrained, Learning, Responsive, or Attuned to the Acorn Flute. The more in sync, the faster the hamster will respond when you use the flute to call it to your shoulder.
-showJadeFluteTraining = false
+showJadeFluteTraining = true
 # Display the default Jade inventory contents so you can see what your hamster is hoarding.
 showJadeInventory = true
 # The duration (in ticks) that action bar messages stay on screen. Only affects your personal computer. Vanilla is 60 (3 seconds), which is barely enough time to realize you're reading. Crank this up to savor the text. (20 ticks = 1 second).
@@ -57,7 +57,7 @@ renameIconPlacement = "LEFT"
 # Helpful whispers on what the heck that cucumber is for.
 enableItemTooltips = true
 # If true, the hamster's age progresses at real-world speed (24 hours = 1 day) instead of Minecraft speed (20 minutes = 1 day).
-displayAgeInIrlTime = false
+displayAgeInIrlTime = true
 # More stats than anyone asked for. Defaults to off— mercifully.
 enableJadeHamsterDebugInfo = false
 # Your personal switch for all announcement notifications. Turning this off is the same as clicking 'Disable All' in the announcement screen. Announcements can still be viewed in the §f§lHamster Tips§r guide book.

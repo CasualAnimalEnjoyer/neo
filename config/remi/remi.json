@@ -10,6 +10,8 @@
   "tabIconSize": 16,
   "syncSelectedCreativeModeTab": false,
   "showCreativeTabNameInSearchbar": true,
+  "switchToSearchTabWhenSearching": true,
+  "rememberCreativeTabPosition": true,
   "maxSidebarTabs": 0,
   "disabledCreativeModeTabs": [
     "minecraft:op_blocks",
@@ -32,7 +34,7 @@
   "disableEmiGlobalConfig": false,
   "dragCheatToInventory": true,
   "enableCategorizedTagPages": true,
-  "enableEntityTags": true,
+  "enableEntityTags": false,
   "enableTagSearchEnhancements": true,
   "disablePaginationWrapping": false,
   "scrollInsteadOfPagination": false,

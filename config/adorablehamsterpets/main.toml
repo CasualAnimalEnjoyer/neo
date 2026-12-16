@@ -43,7 +43,7 @@ enableGuiRenaming = true
 # If true, players can tame frozen, AI-disabled hamsters, instantly breathing life into them like some sort of furry necromancer. Turn this off if you're using command-spawned hamsters as statues or shop displays and don't want your patrons walking off with the merchandise happily following.
 allowTamingAiDisabled = true
 # If true, your weapons will magically pass through your own tamed hamsters. Perfect for those with butter fingers who keep 'accidentally' sending their companions to the great hamster wheel in the sky.
-preventOwnerFriendlyFire = true
+preventOwnerFriendlyFire = false
 # Should Ravagers, the hulking beasts of destruction, flee in terror from a tiny ball of fluff? Yes. Yes, they should.
 enableRavagerFlee = true
 # Turns your hamster into a mobile arachnid-repellent unit. Highly effective.
@@ -87,7 +87,7 @@ hamsterThrowDamage = 20.0
 # Toggle this off if you find the rare, recessive red-eyed hamsters to be a bit too... scary. Reverts them to standard black, but only for you. They will still appear red for everyone else.
 enableRedEyes = true
 # If true, Acorn Ring contracts only cover hamsters. If false, they cover all conventionally owned pets.
-acornRingOnlyProtectsHamsters = false
+acornRingOnlyProtectsHamsters = true
 # If true, wearing an Acorn Ring prevents your direct attacks from damaging pets you own.
 acornRingPreventsDamageToOwnPets = true
 # If true, wearing an Acorn Ring prevents your direct attacks from damaging pets owned by another ring wearer.
@@ -280,7 +280,7 @@ sleepDuringDay = true
 # The mandatory grumpiness period if you rudely awaken a hamster from its bed before it was ready. It won't go back to sleep until this timer runs out. (20 ticks = 1 second)
 bedWakeUpCooldown = 300
 # Warns you if you try to place a Hamster Bed before linking it to a hamster.
-warnOnUnlinkedBedPlacement = true
+warnOnUnlinkedBedPlacement = false
 # A list of players who have already received the 'unlinked bed' warning. Delete your name to experience it all over again.
 playersWhoHaveSeenUnlinkedBedWarning = [  ]
 # How often a sitting hamster gets the sudden urge to clean. It's a 1-in-X chance per tick, so lower numbers mean a higher chance of it happening. (e.g., 1200 = roughly once per minute).
@@ -288,7 +288,7 @@ cleaningChanceDenominator = 1200
 # How often a sitting hamster playfully rolls onto its back. It's a 1-in-X chance per tick, so lower numbers mean a higher chance of it happening. (e.g., 1200 = roughly once per minute)
 rollingChanceDenominator = 1800
 # If true, the hamster's rolling SFX will include a cartoon-ish slide whistle. It's subtle, but some people might get distracted easily or prefer more realism so I turned it off by default.
-enableRollingSlideWhistle = false
+enableRollingSlideWhistle = true
 # Subsurface Scattering, i.e, the amount of light that passes through the hamster's fur. 65 is solid, 255 is pure translucent gelatin.
 furSss = 75
 # Subsurface Scattering, i.e, the amount of light that passes through the hamster's skin (ears, nose, feet). 65 is solid, 255 is pure translucent gelatin.
@@ -387,7 +387,7 @@ inventoryHidingBlacklist = [
     "minecraft:soul_campfire"
 ]
 # Allow healthy wild hamsters to randomly and instantly become infected with Redstone Fever when first approached by a Survival or Adventure player. The dice gets rolled once per hamster even if they are approached again later. So a hamster that doesn't turn on you after you approach can be trusted.
-enableSurfaceSurpriseRedstoneFever = false
+enableSurfaceSurpriseRedstoneFever = true
 # Percentage chance that an undecided hamster contracts Redstone Fever on first approach.
 surfaceSurpriseFeverChance = 25
 # Distance in blocks at which the first eligible player causes the dice roll.

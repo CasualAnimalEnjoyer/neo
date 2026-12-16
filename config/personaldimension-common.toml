@@ -1,0 +1,38 @@
+	[dimension_terrain.block_config]
+		#方块名单模式：BLACKLIST=列表内禁用、其余放行；WHITELIST=仅列表内允许
+		#Allowed Values: WHITELIST, BLACKLIST
+		blockListMode = "BLACKLIST"
+		#方块名单（资源 ID，如 minecraft:stone），按 blockListMode 生效
+		blockList = ["minecraft:bedrock", "minecraft:barrier"]
+
+	[friend_permissions.enabled]
+		enter = true
+		break = true
+		place = true
+		interact_block = true
+		interact_entity = true
+		attack = true
+		container = true
+		pickup = true
+		pvp = true
+		use_projectile = true
+		use_bucket = true
+		modify_block = true
+		spawn_entity = true
+		drop_item = true
+
+	[friend_permissions.defaultOn]
+		enter = true
+		break = true
+		place = true
+		interact_block = true
+		interact_entity = true
+		attack = true
+		container = true
+		pickup = true
+		pvp = true
+		use_projectile = true
+		use_bucket = true
+		modify_block = true
+		spawn_entity = true
+		drop_item = true

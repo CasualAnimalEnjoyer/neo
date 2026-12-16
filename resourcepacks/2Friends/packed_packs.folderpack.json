@@ -1,0 +1,8 @@
+{
+  "module": true,
+  "packIds": [
+    "relative/ChestTexture",
+    "relative/Translations",
+    "relative/RemiCustomGroups"
+  ]
+}

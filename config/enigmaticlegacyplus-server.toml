@@ -52,6 +52,9 @@
 		# Default: 4
 		# Range: 1 ~ 20
 		regeneration = 4
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		decayFactor = 0.1
 
 	[cursedItems.avariceScroll]
 		# Default: 15
@@ -96,6 +99,14 @@
 [else]
 	freezingBoost = true
 
+	[else.starlightBucket]
+		checkExtraContent = false
+
+	[else.majesticElytra]
+		# Default: 75
+		# Range: 0 ~ 95
+		resistanceModifier = 75
+
 	[else.ichorSpear]
 		# Default: 4
 		# Range: 0 ~ 12
@@ -120,7 +131,7 @@
 		# Range: 1.0 ~ 256.0
 		magneticRange = 16.0
 
-	[else.survivalScroll]
+	[else.survivorScroll]
 		# Default: 40
 		# Range: 0 ~ 100
 		healthThreshold = 40
@@ -128,15 +139,38 @@
 	[else.explorerScroll]
 		# Default: 5
 		# Range: 1 ~ 10
-		effectiveRange = 4
+		effectiveRange = 5
 		# Default: 320
 		# Range: 160 ~ 800
 		cooldown = 320
+
+	[else.cosmicScroll]
+		# Default: 12000
+		# Range: 6000 ~ 24000
+		cooldown = 12000
+		# Default: 32
+		# Range: 0 ~ 100
+		spellstoneCooldown = 32
+
+	[else.starlightRing]
+		# Default: 30
+		# Range: 0 ~ 100
+		specialDamageResistance = 30
+
+	[else.quartzRing]
+		# Default: 25
+		# Range: 0 ~ 100
+		specialDamageResistance = 25
 
 	[else.magnetRing]
 		# Default: 8.0
 		# Range: 1.0 ~ 256.0
 		magneticRange = 8.0
+
+	[else.infernalRing]
+		# Default: 60
+		# Range: 0 ~ 100
+		specialDamageResistance = 60
 
 	[else.dislocation]
 		# Default: 16.0
@@ -145,6 +179,9 @@
 
 	[else.storageCrystal]
 		enable = true
+
+	[else.void_stone]
+		devourBlacklist = ["enigmaticlegacyplus:void_stone", "sophisticatedbackpacks:backpack", "sophisticatedbackpacks:copper_backpack", "sophisticatedbackpacks:iron_backpack", "sophisticatedbackpacks:gold_backpack", "sophisticatedbackpacks:diamond_backpack", "sophisticatedbackpacks:netherite_backpack"]
 
 	[else.antiqueBag]
 		extraBookList = []
@@ -184,16 +221,6 @@
 		# Range: 4.0 ~ 64.0
 		effectiveRange = 16.0
 
-	[else.majesticElytra]
-		# Default: 75
-		# Range: 0 ~ 95
-		resistanceModifier = 75
-
-	[else.infernalRing]
-		# Default: 60
-		# Range: 0 ~ 100
-		specialDamageResistance = 60
-
 	[else.enigmaticAmulet]
 		# Default: 2.0
 		# Range: 0.0 ~ 10.0
@@ -229,9 +256,9 @@
 		# Default: 80
 		# Range: 0 ~ 100
 		specialDamageResistance = 80
-		# Default: 1.2
-		# Range: 0.0 ~ 10.0
-		flyingSpeedModifier = 1.2
+		# Default: 0.8
+		# Range: 0.5 ~ 5.0
+		flyingSpeedModifier = 0.8
 		# Default: 1.6
 		# Range: 1.0 ~ 10.0
 		descendingPowerModifier = 1.6
@@ -254,6 +281,9 @@
 		# Default: 64
 		# Range: 1 ~ 128
 		effectiveRange = 64
+		# Default: 240
+		# Range: 20 ~ 1200
+		cooldown = 240
 
 	[abyssItems.theInfinitum]
 		# Default: 200
@@ -294,6 +324,12 @@
 		# Default: 30
 		# Range: 0 ~ 80
 		undeadProbability = 30
+
+	[spellstone.theCube]
+		# Default: 100.0
+		# Range: 0.0 ~ 1000.0
+		damageLimit = 100.0
+		autoTrigger = true
 
 	[spellstone.revivalLeaf]
 		# Default: 5
@@ -482,6 +518,9 @@
 		# Range: 0 ~ 50
 		resistanceProbability = 10
 
+	[blessItems.forgerCrystal]
+		unbreakableRestriction = true
+
 	[blessItems.theBless]
 		# Default: 0.15
 		# Range: 0.0 ~ 1.0
@@ -493,7 +532,7 @@
 	painMultiplier = 200
 	# Default: 24.0
 	# Range: 4.0 ~ 100.0
-	neutralAngerRange = 4.0
+	neutralAngerRange = 24.0
 	# Default: 30
 	# Range: 0 ~ 100
 	armorDebuff = 30
@@ -503,10 +542,10 @@
 	eternalBurning = true
 	#Allowed Values: ALWAYS_LOSS, NEED_CURSE_RING, NEED_CURSE_RING_AND_IGNORE_KEEPINVENTORY
 	soulCrystalsMode = "NEED_CURSE_RING"
-	enableInsomnia = false
+	enableInsomnia = true
 	# Default: 1
 	# Range: 0 ~ 10
-	lootingBonus = 2
+	lootingBonus = 1
 	# Default: 1
 	# Range: 0 ~ 10
 	fortuneBonus = 1
@@ -525,5 +564,6 @@
 	# Range: 0 ~ 10
 	maxSoulCrystalLoss = 9
 	forTheWorthy = true
+	immediatelyCurseBoost = false
 	giveStarterGear = true
 	neutralWhiteList = ["minecraft:bee", "the_bumblezone:bee_queen"]

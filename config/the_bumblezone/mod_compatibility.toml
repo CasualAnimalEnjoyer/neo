@@ -180,7 +180,7 @@
 	#
 	# Adds Bumblezone items to Friends and Foes's Beekeeper trades!
 	#
-	allowFriendsAndFoesBeekeeperTradesCompat = true
+	allowFriendsAndFoesBeekeeperTradesCompat = false
 
 ["Quark Compat"]
 	#----------------------------
