@@ -1,10 +1,10 @@
 {
   "schemaVersion": 9,
-  "currentVersion": "1.268.1",
+  "currentVersion": "1.0.1",
   "modpackName": "Gluttonous Adventures",
   "modpackAuthor": "CasualAnimalEnjoyer",
   "modpackReleaseType": "stable",
-  "updateCheckerId": "https://raw.githubusercontent.com/CasualAnimalEnjoyer/neo/main/updates/",
+  "updateCheckerId": "https://raw.githubusercontent.com/CasualAnimalEnjoyer/neo/refs/heads/main/updates/",
   "advanced": {
     "bccEnabled": false,
     "expandButton": false,

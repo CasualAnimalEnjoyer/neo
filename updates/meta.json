@@ -3,7 +3,7 @@
   "hotfixesFormat": null,
   "versions": [,
 	{
-		"id": "1.268.0",
+		"id": "1.0.0",
 		"releasedAt": 1798184820160,
 		"promotions": {
 			"downloads": {
@@ -12,7 +12,7 @@
 		}
 	},
 	{
-		"id": "1.268.1",
+		"id": "1.0.1",
 		"releasedAt": 1798184820984,
 		"promotions": {
 			"downloads": {
