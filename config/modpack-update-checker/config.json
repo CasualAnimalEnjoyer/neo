@@ -7,7 +7,9 @@
   "updateCheckerId": "https://github.com/CasualAnimalEnjoyer/neo/tree/main/",
   "advanced": {
     "bccEnabled": false,
-    "expandButton": false,
+    "expandButton": true,
+    "buttonOffsetX": 0,
+    "buttonOffsetY": 0,
     "updateCheckerType": 2,
     "retroWarning": false,
     "modpackMods": []
