@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "hotfixesFormat": null,
+  "versions": [
+      {
+        "id": "1.268.0",
+        "releasedAt": 1798184000000,
+        "promotions": {
+            "downloads": {
+                "generic": "https://github.com/CasualAnimalEnjoyer/neo/"
+            },
+        "updateType": "major"
+        }
+    },
+    {
+        "id": "1.268.1",
+        "releasedAt": 1798184820160,
+        "promotions": {
+            "downloads": {
+                "generic": "https://github.com/CasualAnimalEnjoyer/neo/"
+            },
+        "updateType": "minor"
+        }
+    }
+  ]
+}

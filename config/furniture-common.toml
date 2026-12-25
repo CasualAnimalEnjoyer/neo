@@ -5,7 +5,7 @@
 	#Distance in blocks within which mirrors render reflections.
 	# Default: 24
 	# Range: 4 ~ 64
-	renderDistance = 4
+	renderDistance = 6
 	#How many mirror surfaces can reflect at the same time.
 	# Default: 4
 	# Range: 1 ~ 8

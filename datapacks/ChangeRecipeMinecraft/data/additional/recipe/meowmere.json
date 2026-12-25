@@ -5,7 +5,7 @@
 	"r": {"item":"hazentouvelib:radiance_rune"},
 	"a": {"item":"irons_spellbooks:arcane_ingot"},
 	"p": {"item":"hazennstuff:rose_gold_ingot"},
-	"z": {"item":"hazennstuff:zenalite_ingot"},
+	"z": {"item":"hazennstuff:zenalite_ingot"}
   },
   "pattern": [
     " ap",

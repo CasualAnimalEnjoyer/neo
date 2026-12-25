@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 9,
+  "currentVersion": "1.268.1",
+  "modpackName": "Магическо-обжорливые похождения",
+  "modpackAuthor": "CasualAnimalEnjoyer",
+  "modpackReleaseType": "stable",
+  "updateCheckerId": "https://github.com/CasualAnimalEnjoyer/neo/",
+  "advanced": {
+    "bccEnabled": false,
+    "expandButton": false,
+    "updateCheckerType": 2,
+    "retroWarning": false,
+    "modpackMods": []
+  }
+}

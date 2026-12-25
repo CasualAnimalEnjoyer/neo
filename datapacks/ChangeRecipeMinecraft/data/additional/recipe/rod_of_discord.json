@@ -6,7 +6,7 @@
 	"c": {"item":"irons_spellbooks:artificer_cane"},
 	"d": {"item":"irons_spellbooks:dragonskin"},
 	"h": {"item":"hazennstuff:shadestone"},
-	"i": {"item":"hazennstuff:zenalite_ingot"}
+	"z": {"item":"hazennstuff:zenalite_ingot"}
   },
   "pattern": [
     " de",

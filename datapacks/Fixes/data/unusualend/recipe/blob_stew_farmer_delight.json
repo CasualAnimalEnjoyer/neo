@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "unusualend:end_blob"
+    },
+    {
+      "item": "unusualend:end_blob"
+    }
+  ],
+  "result": {
+    "id": "unusualend:blob_stew"
+  },
+  "container": {
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "neoforge:conditions": [
+    {
+      "modid": "farmersdelight",
+      "type": "neoforge:mod_loaded"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "unusualend:carved_warped_squash"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "id": "unusualend:warped_squash_wedge"
+    }
+  ],
+  "tool": {
+    "tag": "neoforge:tools/knives"
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "farmersdelight",
+      "type": "neoforge:mod_loaded"
+    }
+  ]
+}

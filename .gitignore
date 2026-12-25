@@ -1,7 +1,7 @@
 # Ignore everything
 /*
 
-# Allow all directories (required so Git can look inside them)
+# Allow directories (required so Git can look inside them)
 !/.gitignore
 !/config/
 !/datapacks/
@@ -11,3 +11,4 @@
 !/versions/
 !/install_modpack_EN.bat
 !/install_modpack_RU.bat
+!/meta.json
