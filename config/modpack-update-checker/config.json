@@ -4,7 +4,7 @@
   "modpackName": "Gluttonous Adventures",
   "modpackAuthor": "CasualAnimalEnjoyer",
   "modpackReleaseType": "stable",
-  "updateCheckerId": "https://github.com/CasualAnimalEnjoyer/neo/",
+  "updateCheckerId": "https://raw.githubusercontent.com/CasualAnimalEnjoyer/neo/",
   "advanced": {
     "bccEnabled": false,
     "expandButton": true,
