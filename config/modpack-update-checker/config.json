@@ -8,8 +8,8 @@
   "advanced": {
     "bccEnabled": false,
     "expandButton": true,
-    "buttonOffsetX": 0,
-    "buttonOffsetY": 50,
+    "buttonOffsetX": 20,
+    "buttonOffsetY": -50,
     "updateCheckerType": 2,
     "retroWarning": false,
     "modpackMods": []

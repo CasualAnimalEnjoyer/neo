@@ -7,7 +7,7 @@
         "releasedAt": 1798184820160,
         "promotions": {
             "downloads": {
-                "generic": "https://github.com/CasualAnimalEnjoyer/neo/tree/main/"
+                "generic": "https://github.com/CasualAnimalEnjoyer/neo/releases/tag/21.1.268.0/"
             },
         "updateType": "major"
         }
@@ -17,9 +17,9 @@
         "releasedAt": 1798184820160,
         "promotions": {
             "downloads": {
-                "generic": "https://github.com/CasualAnimalEnjoyer/neo/tree/main/"
+                "generic": "https://github.com/CasualAnimalEnjoyer/neo/releases/tag/21.1.268.1/"
             },
-        "updateType": "major"
+        "updateType": "minor"
         }
     }
   ]
